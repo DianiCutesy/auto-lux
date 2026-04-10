@@ -48,7 +48,7 @@ const GalleryModal = ({ isOpen, onClose, cars = mockCars }: GalleryModalProps) =
                 </div>
                 <div>
                   <h2 className="text-2xl font-bold text-text-primary">Vehicle Gallery</h2>
-                  <p className="text-sm text-text-secondary">Explore our premium collection by category</p>
+                  <p className="text-sm text-text-secondary">Explore premium collection by category</p>
                 </div>
               </div>
               <button
